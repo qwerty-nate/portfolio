@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NCW — Nathanael Clevon Warner</title>
+  <title>Nathanael Clevon Warner — Photonics &amp; Quantum Engineering</title>
+  <meta name="description" content="M.S. candidate in Optics and Photonics at Queens College, CUNY. Qutrit-based quantum messaging, photonic circuits, and an analytical chemistry background." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inconsolata:wght@300;400;500&family=Bebas+Neue&display=swap" rel="stylesheet">
@@ -19,7 +20,7 @@
       --border: rgba(201,168,76,0.15);
       --border-bright: rgba(201,168,76,0.4);
       --text: #e8e2d4;
-      --text-dim: #8a8070;
+      --text-dim: #a89e8c;
       --font-display: 'Bebas Neue', sans-serif;
       --font-serif: 'Cormorant Garamond', serif;
       --font-mono: 'Inconsolata', monospace;
@@ -154,7 +155,7 @@
 
     .hero-eyebrow {
       font-family: var(--font-mono);
-      font-size: 10px;
+      font-size: 11px;
       letter-spacing: 0.35em;
       text-transform: uppercase;
       color: var(--gold);
@@ -320,7 +321,7 @@
       align-items: center;
       gap: 12px;
       color: var(--text-dim);
-      font-size: 10px;
+      font-size: 11px;
       letter-spacing: 0.25em;
       text-transform: uppercase;
       opacity: 0;
@@ -351,7 +352,7 @@
 
     .section-label {
       font-family: var(--font-mono);
-      font-size: 10px;
+      font-size: 11px;
       letter-spacing: 0.35em;
       text-transform: uppercase;
       color: var(--gold);
@@ -406,7 +407,7 @@
       line-height: 1;
     }
     .stat-label {
-      font-size: 10px;
+      font-size: 11px;
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--text-dim);
@@ -435,12 +436,12 @@
     .skill-tag::before {
       content: '▸';
       color: var(--gold);
-      font-size: 9px;
+      font-size: 11px;
     }
     .skill-tag:hover { border-color: var(--border-bright); color: var(--text); }
 
-    /* ——— INNOVATIONS ——— */
-    #innovations {
+    /* ——— PROJECTS ——— */
+    #projects {
       padding: 120px 60px;
       min-height: auto;
     }
@@ -454,7 +455,7 @@
 
     .innovations-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 1px;
       background: var(--border);
     }
@@ -495,7 +496,7 @@
     .innovation-card:hover .innovation-year { color: rgba(201,168,76,0.12); }
 
     .innovation-tag {
-      font-size: 9px;
+      font-size: 11px;
       letter-spacing: 0.25em;
       text-transform: uppercase;
       color: var(--gold);
@@ -523,7 +524,7 @@
       margin-top: 20px;
       padding-top: 16px;
       border-top: 1px solid var(--border);
-      font-size: 9px;
+      font-size: 11px;
       letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--gold-dim);
@@ -574,7 +575,7 @@
     }
 
     .exp-domain {
-      font-size: 9px;
+      font-size: 11px;
       letter-spacing: 0.25em;
       text-transform: uppercase;
       color: var(--text-dim);
@@ -590,10 +591,10 @@
       margin-top: 8px;
     }
     .exp-partner-pill {
-      font-size: 8px;
+      font-size: 11px;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--gold-dim);
+      color: var(--text-dim);
       padding: 3px 8px;
       border: 1px solid var(--border);
       background: var(--surface);
@@ -620,37 +621,9 @@
       margin-bottom: 16px;
     }
 
-    /* Toggle for read-more */
-    .exp-toggle {
-      background: none;
-      border: none;
-      color: var(--gold);
-      font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      cursor: none;
-      margin-top: 8px;
-      padding: 0;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      transition: color 0.2s;
-    }
-    .exp-toggle:hover { color: var(--gold-light); }
-    .exp-toggle-arrow { transition: transform 0.3s; display: inline-block; }
-    .exp-toggle.open .exp-toggle-arrow { transform: rotate(90deg); }
-
-    .exp-extended {
-      display: none;
-      margin-top: 20px;
-      border-top: 1px solid var(--border);
-      padding-top: 24px;
-    }
-    .exp-extended.visible { display: block; }
-
-    /* ——— PORTFOLIO (now Employers) ——— */
-    #portfolio {
+    /* ——— EDUCATION & TOOLS ——— */
+    #education {
+      min-height: auto;
       padding: 120px 60px;
     }
 
@@ -687,7 +660,7 @@
     .employer-block:hover::before { opacity: 1; }
 
     .employer-region {
-      font-size: 9px;
+      font-size: 11px;
       letter-spacing: 0.3em;
       text-transform: uppercase;
       color: var(--gold);
@@ -766,7 +739,7 @@
     }
     .contact-link:hover { background: var(--surface2); }
     .contact-link-label {
-      font-size: 10px;
+      font-size: 11px;
       letter-spacing: 0.25em;
       text-transform: uppercase;
       color: var(--text-dim);
@@ -789,7 +762,7 @@
       gap: 8px;
     }
     .form-group label {
-      font-size: 9px;
+      font-size: 11px;
       letter-spacing: 0.25em;
       text-transform: uppercase;
       color: var(--gold-dim);
@@ -913,6 +886,29 @@
     .corner-br { bottom: 20px; right: 20px; transform: scale(-1); }
     .corner-bl { bottom: 20px; left: 20px; transform: scaleY(-1); }
 
+    /* PROJECT DETAILS */
+    .project-featured {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .project-featured .innovation-title { font-size: 40px; }
+    .innovation-desc { font-size: 17px; }
+    .innovation-desc + .innovation-desc { margin-top: 12px; }
+    .innovation-partners { color: var(--text-dim); }
+    .project-links { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 20px; }
+    .project-links a { color: var(--gold); font-size: 13px; text-underline-offset: 4px; }
+    .project-links a:hover { color: var(--gold-light); }
+    .mesh svg { width: 100%; height: auto; display: block; }
+    .mesh figcaption { font-size: 12px; line-height: 1.6; color: var(--text-dim); margin-top: 12px; }
+    .exp-era { font-size: 42px; white-space: nowrap; }
+    .exp-role { font-size: 13px; line-height: 1.5; color: var(--gold); margin: -12px 0 16px; }
+    .stat-num { font-size: 34px; }
+    .stat-label { letter-spacing: 0.04em; text-transform: none; font-size: 13px; line-height: 1.5; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 4px; }
+
     /* STATUS BAR */
     .status-bar {
       position: fixed;
@@ -925,7 +921,7 @@
       padding: 0 60px;
       gap: 40px;
       z-index: 50;
-      font-size: 9px;
+      font-size: 11px;
       letter-spacing: 0.2em;
       color: var(--text-dim);
     }
@@ -941,6 +937,48 @@
       animation: pulse 2s infinite;
     }
     .status-bar-right { margin-left: auto; }
+
+    /* SMALL SCREENS */
+    @media (max-width: 900px) {
+      nav { padding: 16px 20px; background: rgba(7,7,7,0.95); }
+      .nav-links { gap: 16px; overflow-x: auto; margin-left: 20px; }
+      .nav-links a { letter-spacing: 0.06em; }
+      .nav-links li:first-child { display: none; }
+      #home, #about, #contact { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+      .hero-name { font-size: clamp(40px, 13.5vw, 96px); }
+      .hero-eyebrow::before { display: none; }
+      .hero-cta { flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+      .btn-primary, .btn-secondary { padding: 14px 24px; }
+      #home { padding: 0 20px 80px; }
+      .about-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .stat { padding: 18px 14px; }
+      .stat-num { font-size: 26px; }
+      .hero-right { height: auto; }
+      .hero-orb { width: 280px; height: 280px; }
+      .hero-orb-core { inset: 60px; }
+      .hero-eyebrow { letter-spacing: 0.12em; }
+      .scroll-indicator { display: none; }
+      #about, #projects, #experience, #education, #contact { padding: 80px 20px; }
+      .innovations-grid, .employers-grid, .project-featured, .exp-entry { grid-template-columns: minmax(0, 1fr); }
+      .innovation-card, .exp-body, .employer-block { padding: 28px 24px; }
+      .exp-sidebar { padding: 28px 24px 0; border-right: none; }
+      .experience-header { margin-bottom: 40px; }
+      .contact-link { flex-wrap: wrap; gap: 6px; }
+      .contact-link-val { font-size: 16px; }
+      footer { padding: 32px 20px 60px; flex-wrap: wrap; gap: 12px; }
+      .status-bar { padding: 0 20px; letter-spacing: 0.05em; }
+      .status-item:nth-child(2) { display: none; }
+    }
+
+    /* Touch screens have no pointer, so skip the custom cursor */
+    @media (hover: none) {
+      body, .form-submit { cursor: auto; }
+      .cursor, .cursor-ring { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition: none !important; }
+      html { scroll-behavior: auto; }
+    }
   </style>
 </head>
 <body>
@@ -954,9 +992,9 @@
     <ul class="nav-links">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="#innovations">Innovations</a></li>
+      <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#portfolio">Employers</a></li>
+      <li><a href="#education">Education</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -969,14 +1007,14 @@
     <div class="corner-deco corner-tr"></div>
     <div class="corner-deco corner-bl"></div>
     <div class="hero-left">
-      <div class="hero-eyebrow">Computer Engineer · Material Scientist · Builder</div>
+      <div class="hero-eyebrow">Photonics · Quantum Engineering · Chemistry</div>
       <h1 class="hero-name">
         NATHANAEL<br>
         <span>CLEVON</span><br>
         WARNER
       </h1>
       <div class="hero-cta">
-        <a href="#innovations" class="btn-primary">View Innovations</a>
+        <a href="#projects" class="btn-primary">View Projects</a>
         <a href="#contact" class="btn-secondary">Get In Touch</a>
       </div>
     </div>
@@ -1003,121 +1041,118 @@
   <section id="about">
     <div class="about-left reveal">
       <div class="section-label" data-num="01">About</div>
-      <h2 class="section-title">ENGINEER.<br><span style="color:var(--gold)">SCIENTIST.</span><br>BUILDER.</h2>
+      <h2 class="section-title">CHEMIST.<br><span style="color:var(--gold)">PHOTONICS</span><br>ENGINEER IN TRAINING.</h2>
       <div class="about-stats">
         <div class="stat">
-          <div class="stat-num">Computing</div>
-          <div class="stat-label">Hardware, software, mobile systems, and AI</div>
+          <div class="stat-num">Quantum</div>
+          <div class="stat-label">Qutrit circuits, key distribution and messaging protocols in Cirq</div>
         </div>
         <div class="stat">
-          <div class="stat-num">Materials Science</div>
-          <div class="stat-label">Petroleum engineering, textile innovation, and sustainable material development.</div>
+          <div class="stat-num">Photonics</div>
+          <div class="stat-label">Interferometer meshes, laser resonators and optical simulation</div>
         </div>
         <div class="stat">
-          <div class="stat-num">Neurotech</div>
-          <div class="stat-label">Nootropics, haptics, and the translation of neural activity into machine input.</div>
+          <div class="stat-num">Chemistry</div>
+          <div class="stat-label">Trace analysis, sample preparation and product safety testing</div>
         </div>
         <div class="stat">
-          <div class="stat-num">Diplomacy</div>
-          <div class="stat-label">Military intelligence, ambassadorial service, and advocacy for Indigenous and energy rights.</div>
+          <div class="stat-num">Data</div>
+          <div class="stat-label">Signal analysis in Python and MATLAB, including intracranial EEG</div>
         </div>
       </div>
     </div>
     <div class="about-right reveal reveal-delay-2">
       <p class="about-bio">
-        A computer engineer, materials scientist, and neurotechnologist driven by a singular belief: technology, at its highest form, must be both useful and beautiful — <em>Ad Utilitatem et Aestheticam</em>.
+        I'm a master's student in Optics and Photonics at Queens College, CUNY, on the Quantum Engineering track. My thesis takes QChat, a quantum messaging system I built in simulation, toward photonic hardware.
       </p>
       <p class="about-bio">
-        A career spanning hardware and software development, petroleum engineering, neural engineering and public safety. He has built systems used by millions, collaborated with the world's most influential technology companies, and represented countries on international stages.
+        Before photonics I worked as a chemist, testing water, supplements, wearables and materials in regulated labs. That work taught me to document everything, trust a measurement only after checking it, and keep a lab running.
       </p>
-      <div class="skills-grid">
-        <div class="skill-tag">Computer Engineering</div>
-        <div class="skill-tag">Systems Engineering</div>
-        <div class="skill-tag">Petroleum Engineering</div>
-        <div class="skill-tag">Chemical Engineering</div>
-        <div class="skill-tag">Brain-Computer Interfaces</div>
-        <div class="skill-tag">Materials Science</div>
-        <div class="skill-tag">Neuroscience / Haptics</div>
-        <div class="skill-tag">GPU Computing</div>
-        <div class="skill-tag">Augmented Reality</div>
-        <div class="skill-tag">Natural Language Processing</div>
-        <div class="skill-tag">Environmental Sustainability</div>
-        <div class="skill-tag">Social Engineering</div>
-      </div>
+      <p class="about-bio">
+        The question that drew me here is how far quantum teleportation can go. Today it moves quantum states rather than matter, and I want to help build the hardware that does it well.
+      </p>
     </div>
   </section>
 
   <div class="section-divider"></div>
 
-  <!-- INNOVATIONS -->
-  <section id="innovations">
+  <!-- PROJECTS -->
+  <section id="projects">
     <div class="innovations-header reveal">
       <div>
-        <div class="section-label" data-num="02">Innovations</div>
-        <h2 class="section-title">KEY<br><span style="color:var(--gold)">INVENTIONS</span></h2>
+        <div class="section-label" data-num="02">Projects</div>
+        <h2 class="section-title">SELECTED<br><span style="color:var(--gold)">WORK</span></h2>
       </div>
     </div>
     <div class="innovations-grid">
 
-      <div class="innovation-card reveal reveal-delay-1">
-        <div class="innovation-year">09</div>
+      <article class="innovation-card project-featured reveal">
         <div>
-          <div class="innovation-tag">Telecommunications</div>
-          <h3 class="innovation-title">MOBILE HOTSPOT & TETHERING</h3>
-          <p class="innovation-desc">Pioneered the sharing of mobile data via Bluetooth and USB — technology that became a universal standard in modern smartphones.</p>
+          <div class="innovation-tag">Master's thesis · In progress</div>
+          <h3 class="innovation-title">QCHAT: QUTRIT-BASED QUANTUM MESSAGING</h3>
+          <p class="innovation-desc">A messaging system built from three-level quantum systems (qutrits) and simulated in Cirq. It encodes characters in an 81-state ternary scheme and runs the full path from writing and encrypting a message to receiving and reading it.</p>
+          <p class="innovation-desc">Keys come from an entanglement-based quantum key distribution protocol. In simulation, an intercept-and-resend eavesdropper shows up as a higher error rate. The next step is designing interferometer meshes that perform the qutrit gates with light.</p>
+          <div class="project-links">
+            <a href="https://qchat-alpha.vercel.app/" target="_blank" rel="noopener">Live demo</a>
+            <a href="https://github.com/qwerty-nate/qchat" target="_blank" rel="noopener">Source code</a>
+          </div>
+          <div class="innovation-partners">Python · Cirq · NumPy · Matplotlib</div>
         </div>
-        <div class="innovation-partners">TSTT · Bmobile · 2009</div>
-      </div>
+        <figure class="mesh">
+          <svg viewBox="0 0 420 220" role="img" aria-label="Three optical paths crossing through three Mach-Zehnder interferometers">
+            <g fill="none" stroke="#8a6e2f" stroke-width="1.5">
+              <path d="M30 50H390M30 110H390M30 170H390"/>
+            </g>
+            <g fill="#1a1810" stroke="#c9a84c" stroke-width="1.5">
+              <rect x="70" y="36" width="64" height="88"/>
+              <rect x="178" y="96" width="64" height="88"/>
+              <rect x="286" y="36" width="64" height="88"/>
+            </g>
+            <g fill="#e8e2d4" font-family="Inconsolata, monospace" font-size="14" text-anchor="middle">
+              <text x="102" y="85">MZI 1</text><text x="210" y="145">MZI 2</text><text x="318" y="85">MZI 3</text>
+              <text x="14" y="55">0</text><text x="14" y="115">1</text><text x="14" y="175">2</text>
+            </g>
+          </svg>
+          <figcaption>Planned hardware: a photon's path (0, 1 or 2) carries the qutrit. Three Mach-Zehnder interferometers plus phase shifters can perform any single-qutrit gate.</figcaption>
+        </figure>
+      </article>
 
-      <div class="innovation-card reveal reveal-delay-2">
-        <div class="innovation-year">10</div>
+      <article class="innovation-card reveal reveal-delay-1">
         <div>
-          <div class="innovation-tag">Artificial Intelligence</div>
-          <h3 class="innovation-title">GENERATIVE AI</h3>
-          <p class="innovation-desc">Contributed to the foundational work enabling text and sound generation without explicit human instruction — the engine behind today's AI revolution.</p>
+          <div class="innovation-tag">Quantum circuits · In progress</div>
+          <h3 class="innovation-title">EIGHT-QUBIT CONTROL CIRCUIT</h3>
+          <p class="innovation-desc">An investigation of controllable computation on eight qubits. A three-qubit switch selects the operation, and its state sets the parameters for the rest of the circuit.</p>
+          <div class="project-links"><a href="https://github.com/qwerty-nate/8qbgrid" target="_blank" rel="noopener">Source code</a></div>
         </div>
-        <div class="innovation-partners">Amazon · Apple · Microsoft · IBM · Google · SONY · Nintendo · 2010 – </div>
-      </div>
+        <div class="innovation-partners">Python · Cirq</div>
+      </article>
 
-      <div class="innovation-card reveal reveal-delay-3">
-        <div class="innovation-year">13</div>
+      <article class="innovation-card reveal reveal-delay-2">
         <div>
-          <div class="innovation-tag">Fashion / Materials</div>
-          <h3 class="innovation-title">YEEZY</h3>
-          <p class="innovation-desc">Directed business strategy and led material design and manufacturing for one of culture's most iconic brands — transforming petroleum-derived materials into high-performance fashion .</p>
+          <div class="innovation-tag">Laser design · Modern Optics, 2026</div>
+          <h3 class="innovation-title">FIBER-COUPLED LASER SOURCE</h3>
+          <p class="innovation-desc">My part of a class-wide design for a fiber-coupled laser measurement system: the laser source, based on a spherical-mirror resonator, and its technical report.</p>
         </div>
-        <div class="innovation-partners">ADIDAS · PETROTRIN · YEEZY · 2013 - </div>
-      </div>
+        <div class="innovation-partners">Resonator design · Technical writing</div>
+      </article>
 
-      <div class="innovation-card reveal reveal-delay-2">
-        <div class="innovation-year">16</div>
+      <article class="innovation-card reveal reveal-delay-1">
         <div>
-          <div class="innovation-tag">Imaging / Computer Vision</div>
-          <h3 class="innovation-title">HUJI</h3>
-          <p class="innovation-desc">Created a tool for automated photoenhancement and dense information embedding into images — transforming how visual data is encoded and experienced at scale.</p>
+          <div class="innovation-tag">Optical simulation</div>
+          <h3 class="innovation-title">MICHELSON INTERFEROMETER</h3>
+          <p class="innovation-desc">An interactive simulation showing how coherence length, phase noise and mirror offset change the interference pattern.</p>
         </div>
-        <div class="innovation-partners">Manhole Inc. · 2016</div>
-      </div>
+        <div class="innovation-partners">React · Modern Optics coursework</div>
+      </article>
 
-      <div class="innovation-card reveal reveal-delay-3">
-        <div class="innovation-year">21</div>
+      <article class="innovation-card reveal reveal-delay-2">
         <div>
-          <div class="innovation-tag">Computer Vision / AI</div>
-          <h3 class="innovation-title">NETWORKED COMPUTER VISION</h3>
-          <p class="innovation-desc">Developed logic execution for visual communication at scale — enabling distributed machines to see, interpret, and act on the visual world in concert.</p>
+          <div class="innovation-tag">Technical writing</div>
+          <h3 class="innovation-title">ELECTRODYNAMICS NOTES</h3>
+          <p class="innovation-desc">Worked write-ups of graduate electrodynamics, typeset in LaTeX and organized as a reference for later photonics work.</p>
         </div>
-        <div class="innovation-partners">Google · HUJI · Tesla · 2021</div>
-      </div>
-
-      <div class="innovation-card reveal reveal-delay-4">
-        <div class="innovation-year">∞</div>
-        <div>
-          <div class="innovation-tag">Frontier Science</div>
-          <h3 class="innovation-title">INSTANTANEOUS TRANSPORT</h3>
-          <p class="innovation-desc">The ultimate ambition — founding a new scientific discipline at the edge of what physics permits. The work that defines the next chapter.</p>
-        </div>
-        <div class="innovation-partners">In progress</div>
-      </div>
+        <div class="innovation-partners">LaTeX · MathJax</div>
+      </article>
 
     </div>
   </section>
@@ -1127,226 +1162,166 @@
   <!-- EXPERIENCE -->
   <section id="experience">
     <div class="experience-header reveal">
-      <div class="section-label" data-num="03">Training & Experience</div>
-      <h2 class="section-title">THE<br><span style="color:var(--gold)">BACKGROUND</span></h2>
+      <div class="section-label" data-num="03">Experience</div>
+      <h2 class="section-title">LAB<br><span style="color:var(--gold)">EXPERIENCE</span></h2>
     </div>
 
     <div class="experience-entries">
 
-      <!-- Entry 1: Computing -->
       <div class="exp-entry reveal">
         <div class="exp-sidebar">
-          <div class="exp-era">2005</div>
-          <div class="exp-domain">Computer Engineering<br>Hardware · Assembly · Manufacturing</div>
-          <div class="exp-partners">
-            <span class="exp-partner-pill">Microsoft</span>
-            <span class="exp-partner-pill">Apple</span>
-            <span class="exp-partner-pill">HP</span>
-            <span class="exp-partner-pill">Android</span>
-          </div>
+          <div class="exp-era">2024–25</div>
+          <div class="exp-domain">Environmental testing<br>Queens, NY</div>
         </div>
         <div class="exp-body">
-          <h3 class="exp-title">COMPUTING FOUNDATIONS</h3>
-          <p class="exp-narrative">
-            In 2005, I joined a computing class. Part of a United Nations and British Commonwealth initiative. I was trained on the hardware of the era, translation from assembly to machine code, and the electrical basis of programming.
-          </p>
-          <button class="exp-toggle" onclick="toggleExp(this)">
-            <span class="exp-toggle-arrow">▸</span> Read Full Story
-          </button>
-          <div class="exp-extended">
-            <p class="exp-narrative">
-              In 2011, a push for North American manufacturing led to my employment with Hewlett-Packard. I became a metallurgist and manufacturing technician, assembling laptops and personal computers from the component level up.
-            </p>
-            <p class="exp-narrative">
-              In 2012 I began working for the Open Handset Alliance — the consortium behind Android. After training in manufacturing and mobile programming, I led a team dedicated to building an all-metal premium device to compete with the iPhone and Galaxy lines. My team created the HTC One series and the Sense interface layer for Android. These years culminated in a Master's in Engineering from Stanford and a PhD from the University of the West Indies, with theses spanning battery stability, electrical conductivity, network reliability, CPU/GPU dual processing, and dynamic memory management for mobile and IoT.
-            </p>
+          <h3 class="exp-title">ALS GLOBAL</h3>
+          <div class="exp-role">Environmental Chemist · Nov 2024 – Nov 2025</div>
+          <p class="exp-narrative">Prepared water and soil samples by solid-phase extraction for HPLC analysis in an EPA-regulated lab. Ran daily quality control checks, tracked samples through reporting, and flagged out-of-specification results.</p>
+          <div class="exp-partners">
+            <span class="exp-partner-pill">SPE</span>
+            <span class="exp-partner-pill">HPLC</span>
+            <span class="exp-partner-pill">Quality control</span>
           </div>
         </div>
       </div>
 
-      <!-- Entry 2: Software & Games -->
-      <div class="exp-entry reveal reveal-delay-1">
+      <div class="exp-entry reveal">
         <div class="exp-sidebar">
-          <div class="exp-era">2009</div>
-          <div class="exp-domain">Software Development<br>Social Media · Gaming · VR</div>
-          <div class="exp-partners">
-            <span class="exp-partner-pill">META</span>
-            <span class="exp-partner-pill">YEEZY</span>
-            <span class="exp-partner-pill">HTC</span>
-            <span class="exp-partner-pill">Niantic</span>
-          </div>
+          <div class="exp-era">2022–24</div>
+          <div class="exp-domain">Appliance testing<br>New York, NY</div>
         </div>
         <div class="exp-body">
-          <h3 class="exp-title">SOFTWARE, GAMES & VIRTUAL REALITY</h3>
-          <p class="exp-narrative">
-            I had worked for Facebook in 2009 after my posts and memes became explosively popular on the internet. The company wanted to extend the platform beyond text and media and get involved in gaming. I trained in HTML, CSS, JS, Adobe Flash, OpenGL, and MySQL, building games including FarmVille and Ninja Saga.
-          </p>
-          <button class="exp-toggle" onclick="toggleExp(this)">
-            <span class="exp-toggle-arrow">▸</span> Read Full Story
-          </button>
-          <div class="exp-extended">
-            <p class="exp-narrative">
-              I wrote and reviewed code on message integrity, self-deleting files, and emoji integration for the major emerging social platforms of that generation — Instagram, Snapchat, WhatsApp, Douyin, and Line. I then turned focus to mobile gaming, creating Android emulators for the PSP and Game Boy Advance, with ports of Pokémon and Street Fighter.
-            </p>
-            <p class="exp-narrative">
-              My group was approached by Kardashian-West to join the building of Kim Kardashian: Hollywood — an opportunity that evolved into an in-house gaming studio at YEEZY and investments into eSports, directly leading to the creation of virtual reality hardware.
-            </p>
-            <p class="exp-narrative">
-              The historical business partnership between Trinidad & Tobago, Korea, and Japan — and the friendship between Kanye West, Hideo Kojima, and Takashi Murakami — resulted in the creation of the HTC VIVE. I worked on concept, development, and manufacturing management on the factory floors.
-            </p>
+          <h3 class="exp-title">FELIX STORCH INC.</h3>
+          <div class="exp-role">Quality Assurance Engineering Technician · Dec 2022 – May 2024</div>
+          <p class="exp-narrative">Tested commercial refrigerators and freezers for energy use and temperature accuracy, then turned the equipment data into efficiency reports.</p>
+          <div class="exp-partners">
+            <span class="exp-partner-pill">Compliance testing</span>
+            <span class="exp-partner-pill">Excel</span>
+            <span class="exp-partner-pill">Access</span>
           </div>
         </div>
       </div>
 
-      <!-- Entry 3: Materials -->
-      <div class="exp-entry reveal reveal-delay-2">
+      <div class="exp-entry reveal">
         <div class="exp-sidebar">
-          <div class="exp-era">2013</div>
-          <div class="exp-domain">Materials Science<br>R&D · Simulation · Fashion</div>
-          <div class="exp-partners">
-            <span class="exp-partner-pill">YEEZY</span>
-            <span class="exp-partner-pill">ADIDAS</span>
-            <span class="exp-partner-pill">PETROTRIN</span>
-            <span class="exp-partner-pill">SKIMS</span>
-          </div>
+          <div class="exp-era">2020–22</div>
+          <div class="exp-domain">Wearables<br>San Francisco, CA</div>
         </div>
         <div class="exp-body">
-          <h3 class="exp-title">MATERIALS SCIENCE & YEEZY</h3>
-          <p class="exp-narrative">
-            In 2013, I approached Kanye West with a proposal for PETROTRIN to become the materials supplier for YEEZY's partnership with ADIDAS — refining crude oil into nylon, acrylic, polyester fabrics, and polyurethane soles. I was hired into the consortium and trained on full-cycle material development.
-          </p>
-          <button class="exp-toggle" onclick="toggleExp(this)">
-            <span class="exp-toggle-arrow">▸</span> Read Full Story
-          </button>
-          <div class="exp-extended">
-            <p class="exp-narrative">
-              Material R&D was being done by pen, paper, and iterative lab testing. Team discussions led us to build material modeling software specifically for the fashion industry — based on COMSOL Multiphysics and Unreal Engine, these tools modeled chemical and physical material interactions and simulated human use of clothing in real-time.
-            </p>
-            <p class="exp-narrative">
-              The creation of this software required recording chemical syntheses and fashion shows, then describing the data to our machines. Our work produced major insights into GPU-based computing and natural language processing that would reverberate far beyond fashion.
-            </p>
-          </div>
-        </div>
-      </div>
-         
-      <!-- Entry 4: Networked Computer Vision -->
-      <div class ="exp-entry reveal reveal-delay-3">
-        <div class="exp-sidebar">
-          <div class="exp-era">2021</div>
-          <div class="exp-domain">Artificial Intelligence<br>Imaging · Networked Computer Vision</div>
+          <h3 class="exp-title">GOOGLE</h3>
+          <div class="exp-role">Product Safety Specialist, Fitbit labs · Dec 2020 – Jun 2022</div>
+          <p class="exp-narrative">Tested watches and headsets for safety, including chemical degradation that simulates real wear. Prepared rubber, metal and fabric samples for analysis and kept chain-of-custody records to ISO/IEC 17025 standards.</p>
           <div class="exp-partners">
-            <span class="exp-partner-pill">HUJI</span>
-            <span class="exp-partner-pill">Tesla</span>
-            <span class="exp-partner-pill">Google</span>
-          </div>
-        </div>
-        <div class="exp-body">
-          <h3 class="exp-title">HUJI & NETWORKED COMPUTER VISION</h3>
-          <p class="exp-narrative">
-            HUJI began as a automated photoenhancement app, applying filters to give images the look of a film photo from the 1980s. The artificial intelligence was improved to be able to identify and edit facial features, posture, background etc. Beyond photoediting, HUJI was able to embed and derive large amounts of information from pictures. 
-          </p>
-          <button class="exp-toggle" onclick="toggleExp(this)">
-            <span class="exp-toggle-arrow">▸</span> Read Full Story
-          </button>
-          <div class="exp-extended">
-            <p class="exp-narrative">
-              In 2021 I used HUJI AI to break blockchain encryption, mapping hashes to a color representation then brute forcing with high ends GPUs. Following this, I was approached by Elon Musk to help with networked computer vision for automated vehicles. 
-            </p>
-            <p class="exp-narrative">
-              I rewrote the logic of computing sequential visual information and improved the efficiency of communicating visuospatial data between the Tesla network and the city surveillance grid.
-            </p>
+            <span class="exp-partner-pill">Wet chemistry</span>
+            <span class="exp-partner-pill">ISO/IEC 17025</span>
+            <span class="exp-partner-pill">Python</span>
           </div>
         </div>
       </div>
 
-      <!-- Entry 5: Politics & Service -->
-      <div class="exp-entry reveal reveal-delay-4">
+      <div class="exp-entry reveal">
         <div class="exp-sidebar">
-          <div class="exp-era">∗</div>
-          <div class="exp-domain">Public Service<br>Intelligence · Diplomacy · Policy</div>
-          <div class="exp-partners">
-            <span class="exp-partner-pill">USA</span>
-            <span class="exp-partner-pill">T&T</span>
-            <span class="exp-partner-pill">UN</span>
-          </div>
+          <div class="exp-era">2020</div>
+          <div class="exp-domain">Dietary supplements<br>Los Angeles, CA</div>
         </div>
         <div class="exp-body">
-          <h3 class="exp-title">DIPLOMACY & MILITARY SERVICE</h3>
-          <p class="exp-narrative">
-            A dual citizen of the United States and Trinidad & Tobago, I have served in the militaries of both nations as an intelligence agent, trained in self-defense and political action. My ethics are humanist and futurist with an acute awareness of ecological impact.
-          </p>
-          <button class="exp-toggle" onclick="toggleExp(this)">
-            <span class="exp-toggle-arrow">▸</span> Read More
-          </button>
-          <div class="exp-extended">
-            <p class="exp-narrative">
-              I served as an Ambassador of Trinidad and Tobago, representing my country's energy and technology sectors in international conferences and legal proceedings. I have championed the water and energy rights of Indigenous Peoples and the advancement of solar energy and biofuels — as a means to balance the ecological impact of the technologies I have built.
-            </p>
+          <h3 class="exp-title">ELEMENT MATERIALS TECHNOLOGY</h3>
+          <div class="exp-role">Analytical Chemist · Jan – Jun 2020</div>
+          <p class="exp-narrative">Digested supplement samples with acid and microwave heating, then measured trace toxic metals by ICP-MS.</p>
+          <div class="exp-partners">
+            <span class="exp-partner-pill">ICP-MS</span>
+            <span class="exp-partner-pill">Acid digestion</span>
+            <span class="exp-partner-pill">LIMS</span>
           </div>
         </div>
       </div>
+
+      <div class="exp-entry reveal">
+        <div class="exp-sidebar">
+          <div class="exp-era">2018</div>
+          <div class="exp-domain">Neuroscience research<br>Los Angeles, CA</div>
+        </div>
+        <div class="exp-body">
+          <h3 class="exp-title">UCLA</h3>
+          <div class="exp-role">Research Assistant, Laboratory of Neuroimaging and Neuromodulation</div>
+          <p class="exp-narrative">Analyzed intracranial EEG to study theta oscillations while people imagined navigating a space. First author on the research poster “Theta Oscillations in the Human Medial Temporal Lobe during Imagined Spatial Navigation,” with Z. Aghajan, S. Levy, D. Villaroman and N. Suthana.</p>
+          <div class="exp-partners">
+            <span class="exp-partner-pill">MATLAB</span>
+            <span class="exp-partner-pill">Signal analysis</span>
+            <span class="exp-partner-pill">Intracranial EEG</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-entry reveal">
+        <div class="exp-sidebar">
+          <div class="exp-era">2014–16</div>
+          <div class="exp-domain">Materials R&amp;D<br>Trinidad and Tobago</div>
+        </div>
+        <div class="exp-body">
+          <h3 class="exp-title">PETROTRIN</h3>
+          <div class="exp-role">Research and Development Chemist</div>
+          <p class="exp-narrative">Studied how petroleum-based polymers used in textiles degrade, and how plastics could be recycled into fabric.</p>
+          <div class="exp-partners">
+            <span class="exp-partner-pill">Polymers</span>
+            <span class="exp-partner-pill">Degradation</span>
+            <span class="exp-partner-pill">Recycling</span>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
   <div class="section-divider"></div>
 
-  <!-- EMPLOYERS -->
-  <section id="portfolio">
+  <!-- EDUCATION -->
+  <section id="education">
     <div class="portfolio-header reveal">
       <div>
-        <div class="section-label" data-num="04">Employers</div>
-        <h2 class="section-title">ORGANISATIONS<br><span style="color:var(--gold)">SERVED</span></h2>
+        <div class="section-label" data-num="04">Education</div>
+        <h2 class="section-title">TRAINING<br><span style="color:var(--gold)">&amp; TOOLS</span></h2>
       </div>
     </div>
     <div class="employers-grid">
 
-      <div class="employer-block reveal reveal-delay-1">
-        <div class="employer-region">United States</div>
+      <div class="employer-block reveal">
+        <div class="employer-region">Degrees</div>
         <ul class="employer-list">
-          <li>The United States Government</li>
-          <li>Microsoft</li>
-          <li>Google</li>
-          <li>Apple</li>
-          <li>Amazon</li>
-          <li>Anthropic</li>
-          <li>META</li>
-          <li>Niantic</li>
-          <li>Hewlett-Packard</li>
-          <li>Howard University</li>
-          <li>University of California</li>
+          <li>M.S. Optics and Photonics, Queens College, CUNY (expected Spring 2028)</li>
+          <li>B.S. Chemistry, minors in Mathematics and Biology, Howard University (2019)</li>
+          <li>President, American Chemical Society chapter, Howard University</li>
         </ul>
       </div>
 
-      <div class="employer-block reveal reveal-delay-2">
-        <div class="employer-region">Trinidad & Tobago</div>
+      <div class="employer-block reveal">
+        <div class="employer-region">Graduate coursework</div>
         <ul class="employer-list">
-          <li>The Trinidad & Tobago Government</li>
-          <li>Telecommunication Services of Trinidad & Tobago</li>
-          <li>Trinidad & Tobago Electricity Commission</li>
-          <li>Petrotrin</li>
-          <li>Sokelma</li>
+          <li>Applied Electrodynamics</li>
+          <li>Modern Optics</li>
+          <li>Computational Methods in Physics</li>
+          <li>Photonics Lab (Spring 2027)</li>
         </ul>
       </div>
 
-      <div class="employer-block reveal reveal-delay-3">
-        <div class="employer-region">Asia</div>
+      <div class="employer-block reveal">
+        <div class="employer-region">Quantum and computing</div>
         <ul class="employer-list">
-          <li>HTC</li>
-          <li>Samsung</li>
-          <li>SONY</li>
-          <li>Nokia</li>
-          <li>Konami</li>
-          <li>Motorola</li>
-          <li>Nintendo</li>
-          <li>The Pokémon Company</li>
+          <li>Python, NumPy and Matplotlib</li>
+          <li>Cirq</li>
+          <li>MATLAB</li>
+          <li>Zemax OpticStudio (learning)</li>
+          <li>LaTeX and Git</li>
         </ul>
       </div>
 
-      <div class="employer-block reveal reveal-delay-4">
-        <div class="employer-region">Europe</div>
+      <div class="employer-block reveal">
+        <div class="employer-region">Laboratory</div>
         <ul class="employer-list">
-          <li>Adidas</li>
-          <li>NextMind</li>
+          <li>ICP-MS and HPLC</li>
+          <li>Solid-phase extraction and acid digestion</li>
+          <li>ISO/IEC 17025 documentation</li>
+          <li>Instrument upkeep and hazardous waste handling</li>
         </ul>
       </div>
 
@@ -1361,7 +1336,7 @@
       <div class="section-label" data-num="05">Contact</div>
       <h2 class="section-title">LET'S<br><span style="color:var(--gold)">BUILD</span><br>TOGETHER</h2>
       <p class="contact-intro">
-        Whether it's a frontier engineering challenge, a creative collaboration, or a conversation about the future — I'm open to meaningful work.
+        I'm looking for a Summer 2027 internship in photonics or quantum hardware. I'm also glad to hear from anyone working on qutrits, integrated photonics or quantum communication.
       </p>
       <div class="contact-links">
         <a href="mailto:nathanaelwarner@proton.me" class="contact-link">
@@ -1382,19 +1357,19 @@
       <form class="contact-form" onsubmit="handleSubmit(event)">
         <div class="form-group">
           <label>Your Name</label>
-          <input type="text" placeholder="Full name" />
+          <input type="text" placeholder="Full name" name="name" required />
         </div>
         <div class="form-group">
           <label>Email Address</label>
-          <input type="email" placeholder="your@email.com" />
+          <input type="email" placeholder="your@email.com" name="email" required />
         </div>
         <div class="form-group">
           <label>Subject</label>
-          <input type="text" placeholder="What's this about?" />
+          <input type="text" placeholder="What's this about?" name="subject" required />
         </div>
         <div class="form-group">
           <label>Message</label>
-          <textarea placeholder="Tell me about your project..."></textarea>
+          <textarea name="message" required placeholder="Tell me about your project..."></textarea>
         </div>
         <button type="submit" class="form-submit">Send Message</button>
       </form>
@@ -1403,7 +1378,7 @@
 
   <!-- FOOTER -->
   <footer>
-    <div class="footer-copy">© 2025 Nathanael Clevon Warner. All rights reserved.</div>
+    <div class="footer-copy">© 2026 Nathanael Clevon Warner. All rights reserved.</div>
     <div class="footer-motto">Ad Utilitatem et Aestheticam</div>
   </footer>
 
@@ -1411,9 +1386,9 @@
   <div class="status-bar">
     <div class="status-item">
       <div class="status-dot"></div>
-      Available for collaboration
+      Seeking Summer 2027 internship
     </div>
-    <div class="status-item">NCW // PORTFOLIO v2.0</div>
+    <div class="status-item">NCW // PORTFOLIO v3.0</div>
     <div class="status-item status-bar-right" id="clock"></div>
   </div>
 
@@ -1456,33 +1431,17 @@
     setInterval(updateClock, 1000);
     updateClock();
 
-    // Form submit
+    // Contact form: the site has no server, so open a pre-filled email
+    // instead of claiming a message was sent when it wasn't
     function handleSubmit(e) {
       e.preventDefault();
-      const btn = e.target.querySelector('.form-submit');
-      btn.textContent = 'Message Sent ✓';
-      btn.style.background = 'var(--gold)';
-      btn.style.color = 'var(--black)';
-      setTimeout(() => {
-        btn.textContent = 'Send Message';
-        btn.style.background = '';
-        btn.style.color = '';
-      }, 3000);
+      const data = new FormData(e.target);
+      const body = `${data.get('message')}\n\n${data.get('name')}\n${data.get('email')}`;
+      window.location.href = 'mailto:nathanaelwarner@proton.me'
+        + '?subject=' + encodeURIComponent(data.get('subject'))
+        + '&body=' + encodeURIComponent(body);
     }
 
-    // Experience toggle
-    function toggleExp(btn) {
-      const extended = btn.nextElementSibling;
-      const isOpen = extended.classList.contains('visible');
-      extended.classList.toggle('visible');
-      btn.classList.toggle('open');
-      btn.querySelector('.exp-toggle-arrow').textContent = isOpen ? '▸' : '▾';
-      btn.childNodes[1].textContent = isOpen ? ' Read Full Story' : ' Close';
-      // fix for "Read More" variant
-      if (btn.childNodes[1].textContent.trim() === 'Close' && btn.dataset.label) {
-        btn.childNodes[1].textContent = ' Close';
-      }
-    }
   </script>
 </body>
 </html>
